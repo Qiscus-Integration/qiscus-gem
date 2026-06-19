@@ -26,7 +26,7 @@ Semua fitur itu diakses lewat HTTP API.
 
 ```ruby
 # Gemfile
-gem "qiscus", git: "git@bitbucket.org:qiscus/qiscus-gem.git", tag: "v0.1.0"
+gem "qiscus", git: "https://github.com/Qiscus-Integration/qiscus-gem.git", tag: "v0.1.0"
 ```
 
 ## Configure (optional)
@@ -140,7 +140,7 @@ config, and JWT login into a host Rails app.
 
 ```bash
 # Gemfile
-gem "qiscus", git: "git@bitbucket.org:qiscus/qiscus-gem.git", tag: "v0.1.0"
+gem "qiscus", git: "https://github.com/Qiscus-Integration/qiscus-gem.git", tag: "v0.1.0"
 gem "jwt"
 
 bundle install
