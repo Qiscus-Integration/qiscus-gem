@@ -1,0 +1,13 @@
+================================================================================
+Qiscus Omnichannel addon scaffolded.
+
+Next steps:
+  1. Add `gem "jwt"` to your Gemfile (used to verify AppCenter tokens) and run bundle install.
+  2. rails db:migrate
+  3. Set ENV:
+       QISCUS_ADDON_JWT  - the shared AppCenter JWT secret (HS256)
+       QISCUS_BASE_URL   - optional, defaults to https://multichannel-api.qiscus.com
+  4. Add `before_action :authenticate_user` to controllers that require a
+     logged-in app. Build API calls with `@current_app.client` (e.g.
+     `@current_app.client.room.resolved(room_id)`).
+================================================================================

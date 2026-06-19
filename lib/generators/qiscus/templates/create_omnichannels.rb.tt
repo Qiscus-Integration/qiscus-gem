@@ -1,0 +1,13 @@
+class CreateOmnichannels < ActiveRecord::Migration<%= migration_version %>
+  def change
+    create_table :omnichannels do |t|
+      t.string :code
+      t.string :secret
+      t.string :admin_token_long
+      t.string :admin_email
+
+      t.timestamps
+    end
+    add_index :omnichannels, :code, unique: true
+  end
+end
